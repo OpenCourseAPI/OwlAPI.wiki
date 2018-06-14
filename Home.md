@@ -6,4 +6,4 @@ This page is a hub for expanded docs and examples from the introductory document
 
 [Examples]()
 
-[Scraper Documentation]()
+[Scraper Documentation](https://github.com/FoothillCSClub/OwlAPI/wiki/Scraper-Documentation)
